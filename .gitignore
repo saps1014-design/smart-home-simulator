@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+smart_home_data.json
+test_smart_home_data.json
+
+.vscode/
